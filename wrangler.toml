@@ -1,0 +1,14 @@
+name = "muse-watch"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[[kv_namespaces]]
+binding = "MUSE_KV"
+id = "REPLACE_WITH_YOUR_KV_ID"
+
+[vars]
+SLACK_BOT_USER_ID = "U0CN2SV9U9Z"
+WATCH_CHANNEL_ID  = "C0CEJCTURPE"
+WATCH_USER_IDS    = "U0CE05LMEDV"
+GITHUB_REPO       = "tanjiawenai-ai/muse-watch-repo"
+ACK_TEXT          = "收到，已存进收件箱。"
